@@ -37,8 +37,8 @@ services:
       - DETECT_RELAY_IP=yes
     command: -n --log-file=stdout --redis-userdb="ip=redis connect_timeout=30"
   filepizza:
-    # upstream: kern/filepizza:latest@sha256:79cb54a3272e3bb0326cafc9397568f5b182cc289b7ddefae85f736e63ecc339
-    image: registry.lazycat.cloud/czyt/kern/filepizza:befe2c7e5b3cd282
+    # upstream: kern/filepizza:latest@sha256:a5ac8d5ae438dcd74446a36dd73bd01959ab1dce9a5bd82fb0cd80d588c09e81
+    image: registry.lazycat.cloud/czyt/kern/filepizza:7e0ef685430a3686
     environment:
       - PORT=8080
       - REDIS_URL=redis://redis:6379
